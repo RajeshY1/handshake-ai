@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-950 text-navy-100 font-sans antialiased;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #243b53 #0a1929;
+  }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: #0a1929; }
+  ::-webkit-scrollbar-thumb { background: #243b53; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #334e68; }
+}
+
+@layer components {
+  .card {
+    @apply bg-navy-900 border border-navy-800 rounded-xl;
+  }
+  .btn-primary {
+    @apply bg-accent-600 hover:bg-accent-500 text-white font-medium px-4 py-2.5 rounded-lg transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-navy-800 hover:bg-navy-700 text-navy-100 font-medium px-4 py-2.5 rounded-lg transition-colors duration-150 border border-navy-700;
+  }
+  .btn-success {
+    @apply bg-emerald-600 hover:bg-emerald-500 text-white font-medium px-4 py-2.5 rounded-lg transition-colors duration-150;
+  }
+  .btn-danger {
+    @apply bg-rose-600 hover:bg-rose-500 text-white font-medium px-4 py-2.5 rounded-lg transition-colors duration-150;
+  }
+  .input {
+    @apply w-full bg-navy-950 border border-navy-700 rounded-lg px-3.5 py-2.5 text-navy-100 placeholder-navy-500 focus:outline-none focus:border-accent-500 focus:ring-1 focus:ring-accent-500 transition-colors;
+  }
+  .label {
+    @apply block text-sm font-medium text-navy-300 mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium;
+  }
+}

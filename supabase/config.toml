@@ -1,0 +1,2 @@
+[functions.handshake-api]
+verify_jwt = false
